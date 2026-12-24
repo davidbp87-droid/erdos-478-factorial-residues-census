@@ -13,7 +13,7 @@ Mean ratio 0.632095138447; in 200,000<p<=300,000 min ratio
 largest deviation from 1-1/e is 0.003188475253. Only socialist prime
 in range is p=5.
 
-Package (code, data, logs, verification): REPO_URL_PLACEHOLDER
+Package (code, data, logs, verification): https://github.com/davidbp87-droid/erdos-478-factorial-residues-census
 
 Method and verification are documented in the package README, including
 an independent second implementation (Wilson pairing) agreeing byte-for-byte
