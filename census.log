@@ -1,0 +1,7 @@
+Command: ./census478 500000 factorial_residue_counts.csv (nice -n 10)
+Run truncated under shared-CPU load after completing all primes p<=300000;
+CSV truncated to the 25,997 complete rows p<=300,000 (last row 299993 189802).
+Statistics recomputed from the CSV by verify478.py (see verify.log):
+primes=25997 max_p=299993 mean_ratio=0.632095138447
+p>200000: min ratio 0.629079698410 at p=211811, max ratio 0.635309034082 at p=237401, count 8013
+Second implementation verify478b.c output to p<=100000 byte-identical to census prefix.

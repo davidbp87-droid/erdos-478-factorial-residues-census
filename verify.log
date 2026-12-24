@@ -1,0 +1,4 @@
+primes=25997 max_p=299993 mean_ratio=0.632095138447
+min_ratio (0.45454545454545453, 11, 5) max_ratio (0.6956521739130435, 23, 16)
+p>200000: min (0.6290796984103753, 211811, 133246) max (0.635309034081575, 237401, 150823) count 8013
+OK: direct recomputation to 2000, OEIS prefix, socialist check; negative control rejected
